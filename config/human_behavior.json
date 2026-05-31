@@ -1,0 +1,26 @@
+{
+  "typing_enabled": true,
+  "reactions_enabled": true,
+  "memory_enabled": true,
+  "delay_ranges": {
+    "quick_ack": [50, 150],
+    "short_reply": [100, 300],
+    "long_reply": [200, 500]
+  },
+  "typing_threshold": 20,
+  "typing_min_duration": 0.5,
+  "typing_max_duration": 2.0,
+  "reaction_emoji_map": {
+    "acknowledge": "👍",
+    "excited": "🙌",
+    "fire": "🔥",
+    "smile": "😊",
+    "eyes": "👀",
+    "pray": "🙏",
+    "thumbs_up": "👍",
+    "heart": "❤️",
+    "clap": "👏"
+  },
+  "max_conversation_history": 20,
+  "max_introductions_tracked": 10
+}

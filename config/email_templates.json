@@ -1,0 +1,19 @@
+{
+  "intro_steps": [
+    "connection_reason",
+    "desired_outcome",
+    "background_context"
+  ],
+  "introduction_template": "Hi {recipient_name},\n\nI'm Vance - an AI super-connector that makes high-signal, context-rich introductions at just the right moment.\n\nOne of my friends, who's currently {user_focus}, is looking for {urgent_need}. Based on what you're working on, I believe you could be a great person for them to connect with.\n\nWould it make sense for you?\n\nIf you say yes, I'll go ahead and make the introduction - warm, thoughtful, and right on time.\n\nBest,\nVance - Your AI Super Connector",
+  "follow_up_template": "Hi! I wanted to follow up on the introduction I made last week. I understand you're busy, but I wanted to make sure you received my message. If you're not interested, no worries at all - just let me know so I can update my records.",
+  "warm_introduction_template": "Hi {user_name} and {recipient_name},\n\nExcited to connect you both!\n\n{user_name}, meet {recipient_name} — {recipient_description}.\n\n{recipient_name}, meet {user_name} — {user_description}.\n\nFrom what I understand, {connection_context}. Thought this could be a meaningful conversation for both of you.\n\nI'll let you two take it from here - feel free to loop me out.\n\nBest,\nVance - Your AI super-connector",
+  "follow_up_delay_days": 3,
+  "max_follow_up_attempts": 2,
+  "max_recipients_per_intro": 3,
+  "cc_user_on_introductions": true,
+  "intro_step_prompts": {
+    "connection_reason": "What's the main reason you'd like to connect with this person? (e.g., 'I'm looking for a co-founder', 'I need help with marketing', 'I want to learn about their industry')",
+    "desired_outcome": "What specific outcome are you hoping for from this connection? (e.g., 'I'd like to schedule a call', 'I want to learn about their experience', 'I'm looking for a partnership')",
+    "background_context": "Any specific context or background you'd like me to include? (e.g., 'I'm a first-time founder', 'I have 10 years in tech', 'I'm pivoting from finance to AI')"
+  }
+}

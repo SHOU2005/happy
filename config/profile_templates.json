@@ -1,0 +1,76 @@
+{
+  "profile_completion_templates": {
+    "missing_name": {
+      "id": "missing_name",
+      "name": "Missing Name",
+      "description": "Ask for user's name",
+      "template": "What's your name? What should I call you?",
+      "field": "name",
+      "category": "profile_completion",
+      "whatsapp_template_name": "missing_name"
+    },
+    "missing_email": {
+      "id": "missing_email", 
+      "name": "Missing Email",
+      "description": "Ask for user's email address",
+      "template": "What's your email? I need it to connect you with the right people in my network.",
+      "field": "email",
+      "category": "profile_completion",
+      "whatsapp_template_name": "missing_email"
+    },
+    "missing_linkedin": {
+      "id": "missing_linkedin",
+      "name": "Missing LinkedIn", 
+      "description": "Ask for user's LinkedIn profile",
+      "template": "Send me your LinkedIn real quick. I need to see who I'm dealing with before we dive in.",
+      "field": "linkedin",
+      "category": "profile_completion",
+      "whatsapp_template_name": "missing_linkedin"
+    },
+    "missing_goal": {
+      "id": "missing_goal",
+      "name": "Missing Goal",
+      "description": "Ask for user's primary goal",
+      "template": "So what are you actually trying to do right now? Hiring? Fundraising? Sales?",
+      "field": "goal", 
+      "category": "profile_completion",
+      "whatsapp_template_name": "missing_goal"
+    }
+  },
+  "follow_up_templates": {
+    "call_follow_up": {
+      "id": "call_follow_up",
+      "name": "Call Follow-up",
+      "description": "Follow up after call invitation",
+      "template": "Hi {{name}},\n\nYou free right now? Let's jump on a 5-min call. I've got some ideas but I need to hear your story first.",
+      "category": "follow_up",
+      "whatsapp_template_name": "call_follow_up",
+      "variables": ["name"]
+    },
+    "profile_suggest": {
+      "id": "profile_suggest",
+      "name": "Profile Suggestion",
+      "description": "Suggest profiles",
+      "template": "Hey {{name}},\nI've handpicked a few profiles that match your interests.\nYou might find some really good connections here.",
+      "category": "follow_up",
+      "whatsapp_template_name": "profile_suggest",
+      "variables": ["name"]
+    }
+  },
+  "custom_templates": {
+    "custom_1": {
+      "id": "custom_1",
+      "name": "Custom Template 1",
+      "description": "Custom message template",
+      "template": "Hey! What's going on? I'm here to help with whatever you need.",
+      "category": "custom"
+    },
+    "custom_2": {
+      "id": "custom_2", 
+      "name": "Custom Template 2",
+      "description": "Custom message template",
+      "template": "What's up? How can I help you today?",
+      "category": "custom"
+    }
+  }
+}
